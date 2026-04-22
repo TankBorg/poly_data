@@ -1,0 +1,29 @@
+@"
+# Big data files - NEVER commit these
+*.csv
+*.csv.xz
+*.parquet
+*.zip
+*.xz
+
+# Data directories
+_data/
+orderfilled/
+processed/
+markets/
+goldsky/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# OS junk
+.DS_Store
+Thumbs.db
+"@ | Out-File -FilePath .gitignore -Encoding utf8
